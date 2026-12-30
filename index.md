@@ -24,7 +24,7 @@ permalink: /
 ## 가입 유형별 약관
 
 - [회원 가입 약관]({{ "/member/signup/" | relative_url }})
-- [트레이너 가입 약관]({{ "/trainer/signup/" | relative_url }})
+- [핏코치 가입 약관]({{ "/trainer/signup/" | relative_url }})
 - [임시회원 가입 약관]({{ "/temp-member/signup/" | relative_url }})
 
 ## 사업자 정보
