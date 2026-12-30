@@ -19,6 +19,7 @@ permalink: /
 - [서비스 이용약관]({{ "/tos/" | relative_url }})
 - [개인정보 처리방침]({{ "/privacy/" | relative_url }})
 - [마케팅 정보 수신 동의]({{ "/marketing/" | relative_url }})
+- [AI 브리핑 1:1 대화 분석 동의]({{ "/ai/chat-briefing/" | relative_url }})
 
 ## 가입 유형별 약관
 
